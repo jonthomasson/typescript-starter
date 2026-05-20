@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+
+# Coverage / test artifacts
+coverage/
+.nyc_output/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vs/
+.idea/
+
+# package-lock.json is committed; pnpm/yarn lockfiles ignored to avoid conflicts
+pnpm-lock.yaml
+yarn.lock
